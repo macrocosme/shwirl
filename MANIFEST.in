@@ -5,4 +5,5 @@ include LICENSE
 recursive-include shwirl *.*
 
 prune shwirl/docs/
-prune README.md
+include CHANGELOG.md
+global-exclude __pycache__ *.py[cod]

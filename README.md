@@ -53,7 +53,7 @@ Status
 shwirl (2017) has been modernised (2026) to Python ≥ 3.10, PySide6/Qt6, current
 VisPy/NumPy/Astropy. Verified: macOS (Apple Silicon, live OpenGL) and Linux
 (continuous integration, headless). Windows untested since modernisation.
-A fresh PyPI release is on its way; meanwhile install from source (below).
+See [CHANGELOG.md](CHANGELOG.md).
 
 Documentation
 -------------
@@ -66,10 +66,16 @@ Requires Python ≥ 3.10. All dependencies (PySide6, VisPy, Astropy, NumPy, SciP
 installed automatically:
 
 ```bash
+pip install shwirl              # add "shwirl[notebook]" for the Jupyter/API extras
+shwirl                          # launch the GUI
+```
+
+From source:
+
+```bash
 git clone https://github.com/macrocosme/shwirl.git
 cd shwirl
-pip install -e .                # add ".[notebook]" for the Jupyter/API extras
-shwirl                          # launch the GUI
+pip install -e .
 ```
 
 Or with conda/micromamba: `micromamba create -f environment.yml`.
@@ -77,10 +83,6 @@ Or with conda/micromamba: `micromamba create -f environment.yml`.
 Optional extras: `[notebook]` (ipywidgets + imageio for the API/widget/movies),
 `[filterbank]` (blimpy, for SigProc `.fil` files); `imageio-ffmpeg` for MP4 export,
 `jupyter_rfb` for a live in-notebook canvas.
-
-> Note: the version currently on PyPI (`pip install shwirl`) is the legacy 2017
-> release and predates the modernisation — prefer the source install above until
-> the new release lands.
 
 Issues, requests and general inquiries
 --------------------------------------
