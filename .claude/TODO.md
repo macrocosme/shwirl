@@ -4,7 +4,7 @@ Future work / deferred items. Newest context at top.
 
 ## New items (2026-07-08)
 
-- [ ] **On merge of `macrocosme/modernize` → master:** drop `?branch=macrocosme/modernize`
+- [x] **On merge of `macrocosme/modernize` → master:** drop `?branch=macrocosme/modernize`
       from the README CI badge (so it tracks master).
 - [ ] **Docs badge shows *failing*:** readthedocs build is stale/broken (pre-modernization
       Sphinx setup) — folds into the existing docs-refresh item; badge will flip once fixed.
@@ -72,11 +72,11 @@ name, not the actual cube. So astropy is correct to reject it; shwirl's error is
 
 ## FITS-loading work — not yet committed (2026-07-08)
 
-- [ ] Commit the robust FITS loader + dimension selection + render fixes on
+- [x] Commit the robust FITS loader + dimension selection + render fixes on
       `macrocosme/modernize` (files: `shwirl/fits_loader.py`, `shwirl/shwirl.py`,
       `shwirl/shaders/render_volume.py`, `shwirl/tests/{test_file_loading,test_render}.py`,
       `.claude/CLAUDE.md`). Exclude the large untracked real cubes in the repo root / `test-data/`.
-- [ ] Decide whether `environment.yml` (untracked, not authored by this work) should be tracked.
+- [x] Decide whether `environment.yml` (untracked, not authored by this work) should be tracked.
 
 ## Carry-over modernization (from CLAUDE.md)
 

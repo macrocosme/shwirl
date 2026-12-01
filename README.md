@@ -1,4 +1,4 @@
-[![CI](https://github.com/macrocosme/shwirl/actions/workflows/ci.yml/badge.svg?branch=macrocosme/modernize)](https://github.com/macrocosme/shwirl/actions/workflows/ci.yml)
+[![CI](https://github.com/macrocosme/shwirl/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/macrocosme/shwirl/actions/workflows/ci.yml)
 [![Documentation Status](https://readthedocs.org/projects/shwirl/badge/?version=latest)](https://shwirl.readthedocs.io/en/latest/)
 [![ascl](https://img.shields.io/badge/ascl-1704.003-blue.svg?colorB=262255)](http://ascl.net/1704.003)
 [![astropy](https://img.shields.io/badge/powered%20by-AstroPy-orange.svg?style=flat)](https://www.astropy.org/)
